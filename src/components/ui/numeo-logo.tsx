@@ -19,23 +19,28 @@ export function NumeoLogo({
 }: NumeoLogoProps) {
   const [pngAvailable, setPngAvailable] = useState<boolean | null>(null);
 
-  // Teste si le PNG fourni par l'utilisateur dans /images/logo-numeo.png est présent
+  // Teste si l'une des images fournies est présente
   useEffect(() => {
     const img = new window.Image();
-    img.src = "/images/logo-numeo.png";
+    img.src = "/images/Numeo.png";
     img.onload = () => setPngAvailable(true);
     img.onerror = () => setPngAvailable(false);
   }, []);
 
   if (variant === "symbol") {
     return (
-      <div className={cn("relative flex items-center justify-center shrink-0", className)}>
+      <div
+        className={cn(
+          "relative flex items-center justify-center shrink-0",
+          className,
+        )}
+      >
         <Image
-          src="/favicon.svg"
+          src="/images/Hexa_Electron_nbg.png"
           alt="NUMEO Logo Symbole"
           width={width}
           height={height}
-          className="h-auto w-auto"
+          className="h-auto w-auto object-contain"
           priority
         />
       </div>
@@ -50,11 +55,11 @@ export function NumeoLogo({
           "relative flex items-center shrink-0 transition-transform duration-200 group-hover:scale-105",
           // En mode sombre : carte blanche arrondie subtile avec ombre douce pour garantir la lisibilité du logo sur fond blanc
           "dark:bg-white dark:px-2 dark:py-1 dark:rounded-lg dark:shadow-sm",
-          className
+          className,
         )}
       >
         <Image
-          src="/images/logo-numeo.png"
+          src="/images/Numeo.png"
           alt="NUMEO - Solutions numériques"
           width={width}
           height={height}
@@ -70,7 +75,7 @@ export function NumeoLogo({
     <div
       className={cn(
         "relative flex items-center gap-2.5 shrink-0 text-foreground transition-transform duration-200 group-hover:scale-105",
-        className
+        className,
       )}
     >
       <svg
@@ -82,7 +87,13 @@ export function NumeoLogo({
         className="h-9 w-auto select-none"
       >
         <defs>
-          <linearGradient id="numeo-nav-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <linearGradient
+            id="numeo-nav-grad"
+            x1="0%"
+            y1="0%"
+            x2="100%"
+            y2="100%"
+          >
             <stop offset="0%" stopColor="#1460AD" />
             <stop offset="50%" stopColor="#4650A2" />
             <stop offset="100%" stopColor="#702F92" />
@@ -100,11 +111,48 @@ export function NumeoLogo({
           />
 
           {/* Globe */}
-          <circle cx="32" cy="34" r="17" stroke="url(#numeo-nav-grad)" strokeWidth="2" fill="none" opacity="0.9" />
-          <ellipse cx="32" cy="34" rx="8.5" ry="17" stroke="url(#numeo-nav-grad)" strokeWidth="1.6" fill="none" opacity="0.8" />
-          <line x1="15" y1="34" x2="49" y2="34" stroke="url(#numeo-nav-grad)" strokeWidth="1.6" opacity="0.8" />
-          <path d="M19 25 Q32 28 45 25" stroke="url(#numeo-nav-grad)" strokeWidth="1.2" fill="none" opacity="0.7" />
-          <path d="M19 43 Q32 40 45 43" stroke="url(#numeo-nav-grad)" strokeWidth="1.2" fill="none" opacity="0.7" />
+          <circle
+            cx="32"
+            cy="34"
+            r="17"
+            stroke="url(#numeo-nav-grad)"
+            strokeWidth="2"
+            fill="none"
+            opacity="0.9"
+          />
+          <ellipse
+            cx="32"
+            cy="34"
+            rx="8.5"
+            ry="17"
+            stroke="url(#numeo-nav-grad)"
+            strokeWidth="1.6"
+            fill="none"
+            opacity="0.8"
+          />
+          <line
+            x1="15"
+            y1="34"
+            x2="49"
+            y2="34"
+            stroke="url(#numeo-nav-grad)"
+            strokeWidth="1.6"
+            opacity="0.8"
+          />
+          <path
+            d="M19 25 Q32 28 45 25"
+            stroke="url(#numeo-nav-grad)"
+            strokeWidth="1.2"
+            fill="none"
+            opacity="0.7"
+          />
+          <path
+            d="M19 43 Q32 40 45 43"
+            stroke="url(#numeo-nav-grad)"
+            strokeWidth="1.2"
+            fill="none"
+            opacity="0.7"
+          />
 
           {/* Nœuds connectés */}
           <circle cx="32" cy="17" r="2.5" fill="#1460AD" />
