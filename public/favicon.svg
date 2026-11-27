@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fav-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1460AD" />
+      <stop offset="50%" stop-color="#4650A2" />
+      <stop offset="100%" stop-color="#702F92" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fond arrondi discret -->
+  <rect width="64" height="64" rx="14" fill="#0B1020" />
+
+  <!-- Hexagone externe -->
+  <path d="M32 6 L54 19 L54 45 L32 58 L10 45 L10 19 Z" stroke="url(#fav-gradient)" stroke-width="3" fill="none" stroke-linejoin="round" />
+  
+  <!-- Globe connecté interne -->
+  <circle cx="32" cy="32" r="15" stroke="url(#fav-gradient)" stroke-width="1.8" fill="none" />
+  <ellipse cx="32" cy="32" rx="7.5" ry="15" stroke="url(#fav-gradient)" stroke-width="1.5" fill="none" />
+  <line x1="17" y1="32" x2="47" y2="32" stroke="url(#fav-gradient)" stroke-width="1.5" />
+  
+  <!-- Nœuds connectés lumineux -->
+  <circle cx="32" cy="17" r="2.2" fill="#1460AD" />
+  <circle cx="47" cy="32" r="2.2" fill="#4650A2" />
+  <circle cx="32" cy="47" r="2.2" fill="#702F92" />
+  <circle cx="17" cy="32" r="2.2" fill="#2D59A8" />
+  <circle cx="32" cy="32" r="2.8" fill="url(#fav-gradient)" />
+</svg>

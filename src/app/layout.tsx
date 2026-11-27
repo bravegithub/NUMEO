@@ -1,41 +1,99 @@
+import type { Metadata, Viewport } from "next";
+import { Navbar, Footer } from "@/components/layout";
 import { Providers } from "@/components";
 import { Toaster } from "@/components/ui/sonner";
+import { JsonLd } from "@/components/global/json-ld";
 import "@/styles/globals.css";
-import { aeonik, cn, generateMetadata, inter } from "@/utils";
+import { aeonik, inter } from "@/utils/constants/fonts";
+import { cn } from "@/lib/utils";
+import { siteConfig } from "@/lib/constants";
 
-export const metadata = generateMetadata();
-
-export default function RootLayout({
-    children,
-}: {
-    children: React.ReactNode;
-}) {
-    return (
-        <html lang="en" className="scrollbar">
-            <body
-                className={cn(
-                    "min-h-screen bg-background text-foreground antialiased !font-default overflow-x-hidden",
-                    aeonik.variable,
-                    inter.variable,
-                )}
-            >
-                <Providers>
-                    <Toaster richColors theme="dark" position="top-right" />
-                    {children}
-                </Providers>
-            </body>
-        </html>
-    );
+export const viewport: Viewport = {
+  themeColor: "#2D59A8",
+  width: "device-width",
+  initialScale: 1,
 };
 
-{/* <div className="absolute top-0 z-[-2] h-screen w-screen bg-background bg-[radial-gradient(100%_50%_at_50%_0%,rgba(168,85,247,0.13)_0,rgba(168,85,247,0)_50%,rgba(168,85,247,0)_100%)]"></div> */ }
-{/* <AnimatedBackground
-                    numSquares={6}
-                    maxOpacity={0.2}
-                    duration={10}
-                    repeatDelay={10}
-                    className={cn(
-                        "[mask-image:radial-gradient(800px_circle_at_center,black,transparent)]",
-                        "inset-0 w-full h-[100%] inset-y-[-30%] hidden md:block",
-                    )}
-                /> */}
+export const metadata: Metadata = {
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: `${siteConfig.name} - ${siteConfig.slogan}`,
+    template: `%s | ${siteConfig.name}`,
+  },
+  description: siteConfig.description,
+  keywords: [
+    "NUMEO",
+    "solutions numériques",
+    "développement web",
+    "développement mobile",
+    "UI/UX design",
+    "applications web",
+    "conseil digital",
+    "maintenance",
+    "création site web",
+    "plateformes sur mesure",
+  ],
+  authors: [{ name: siteConfig.name, url: siteConfig.url }],
+  creator: siteConfig.name,
+  openGraph: {
+    type: "website",
+    locale: "fr_FR",
+    url: siteConfig.url,
+    title: `${siteConfig.name} - ${siteConfig.slogan}`,
+    description: siteConfig.description,
+    siteName: siteConfig.name,
+    images: [
+      {
+        url: siteConfig.ogImage,
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name} - Solutions numériques pour un avenir connecté`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${siteConfig.name} - ${siteConfig.slogan}`,
+    description: siteConfig.description,
+    images: [siteConfig.ogImage],
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+      { url: "/favicon.png", sizes: "32x32" },
+    ],
+    shortcut: "/favicon.svg",
+    apple: "/apple-touch-icon.png",
+  },
+};
+
+export default function RootLayout({
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html
+      lang="fr"
+      suppressHydrationWarning
+      className="scroll-smooth"
+      data-scroll-behavior="smooth"
+    >
+      <body
+        className={cn(
+          "min-h-screen bg-background text-foreground antialiased font-default overflow-x-hidden flex flex-col",
+          aeonik.variable,
+          inter.variable,
+        )}
+      >
+        <JsonLd />
+        <Providers>
+          <Navbar />
+          <main className="flex-1 w-full relative">{children}</main>
+          <Footer />
+          <Toaster richColors position="top-right" />
+        </Providers>
+      </body>
+    </html>
+  );
+}

@@ -23,6 +23,13 @@ const config = {
     },
     extend: {
       colors: {
+        brand: {
+          blue: "var(--brand-blue, #1460AD)",
+          royal: "var(--brand-royal, #2D59A8)",
+          indigo: "var(--brand-indigo, #4650A2)",
+          purple: "var(--brand-purple, #663996)",
+          violet: "var(--brand-violet, #702F92)",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",

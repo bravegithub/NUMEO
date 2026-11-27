@@ -1,42 +1,45 @@
-import { Footer, Navbar } from '@/components';
+import React from "react";
+import Link from "next/link";
+import { ArrowLeft, Home, MessageSquare } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import Link from 'next/link';
+import { NumeoLogo } from "@/components/ui/numeo-logo";
 
-const NotFound = () => {
-    return (
-        <main className="relative flex flex-col items-center justify-center px-4">
+export default function NotFound() {
+  return (
+    <div className="relative flex flex-col items-center justify-center min-h-[70vh] px-4 py-20 text-center">
+      {/* Halo d'ambiance avec les couleurs de marque */}
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-brand-royal/10 dark:bg-brand-royal/15 rounded-full blur-3xl -z-10 pointer-events-none" />
 
-            <Navbar />
+      <div className="mb-6">
+        <NumeoLogo width={160} height={42} />
+      </div>
 
-            <div className="flex flex-col items-center justify-center mx-auto h-screen">
+      <span className="text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full bg-brand-royal/10 text-brand-royal dark:text-brand-blue border border-brand-royal/20">
+        Erreur 404
+      </span>
 
-                <div className="flex items-center justify-center h-full flex-col">
-                    <span className="text-sm font-medium px-3.5 py-1 rounded-md bg-gradient-to-br from-violet-400 to-purple-600 text-neutral-50 not-found">
-                        404
-                    </span>
-                    <h1 className="text-3xl md:text-5xl font-bold text-neutral-50 mt-5">
-                        Not Found
-                    </h1>
-                    <p className="text-base text-neutral-400 font-medium mt-5 text-center mx-auto max-w-xl">
-                        The page you are looking for does not exist. <br /> But don&apos;t worry, we&apos;ve got you covered. You can{" "}
-                        <Link href="/resources/help" className="text-foreground">
-                            contact us
-                        </Link>
-                        .
-                    </p>
-                    <Link href="/">
-                        <Button className="mt-8">
-                            Back to homepage
-                        </Button>
-                    </Link>
-                </div>
+      <h1 className="font-heading text-4xl sm:text-6xl font-bold tracking-tight text-foreground mt-6">
+        Page introuvable
+      </h1>
 
-            </div>
+      <p className="mt-4 text-base sm:text-lg text-muted-foreground max-w-md mx-auto leading-relaxed">
+        La ressource que vous recherchez semble avoir été déplacée, supprimée ou n&apos;a jamais existé.
+      </p>
 
-            <Footer />
-
-        </main>
-    )
+      <div className="flex flex-wrap items-center justify-center gap-4 mt-8">
+        <Button asChild className="gap-2 bg-brand-gradient text-white hover:opacity-95 shadow-md border-0">
+          <Link href="/">
+            <Home className="h-4 w-4" />
+            Retour à l&apos;accueil
+          </Link>
+        </Button>
+        <Button asChild variant="outline" className="gap-2 border-border/80">
+          <Link href="/contact">
+            <MessageSquare className="h-4 w-4" />
+            Nous contacter
+          </Link>
+        </Button>
+      </div>
+    </div>
+  );
 }
-
-export default NotFound
