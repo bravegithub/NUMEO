@@ -9,6 +9,7 @@ interface NumeoLogoProps {
   width?: number;
   height?: number;
   variant?: "full" | "symbol";
+  imageUrl?: string;
 }
 
 export function NumeoLogo({
@@ -16,13 +17,14 @@ export function NumeoLogo({
   width = 150,
   height = 38,
   variant = "full",
+  imageUrl = "",
 }: NumeoLogoProps) {
   const [pngAvailable, setPngAvailable] = useState<boolean | null>(null);
 
   // Teste si l'une des images fournies est présente
   useEffect(() => {
     const img = new window.Image();
-    img.src = "/images/Numeo.png";
+    img.src = "/images/Numeo-nbg.png";
     img.onload = () => setPngAvailable(true);
     img.onerror = () => setPngAvailable(false);
   }, []);
@@ -54,12 +56,12 @@ export function NumeoLogo({
         className={cn(
           "relative flex items-center shrink-0 transition-transform duration-200 group-hover:scale-105",
           // En mode sombre : carte blanche arrondie subtile avec ombre douce pour garantir la lisibilité du logo sur fond blanc
-          "dark:bg-white dark:px-2 dark:py-1 dark:rounded-lg dark:shadow-sm",
+          // "dark:bg-white dark:px-2 dark:py-1 dark:rounded-lg dark:shadow-sm",
           className,
         )}
       >
         <Image
-          src="/images/Numeo.png"
+          src={imageUrl}
           alt="NUMEO - Solutions numériques"
           width={width}
           height={height}

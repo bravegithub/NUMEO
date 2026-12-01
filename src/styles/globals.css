@@ -4,11 +4,11 @@
 
 @layer base {
   :root {
-    --brand-blue: #1460AD;
-    --brand-royal: #2D59A8;
-    --brand-indigo: #4650A2;
+    --brand-blue: #1460ad;
+    --brand-royal: #2d59a8;
+    --brand-indigo: #4650a2;
     --brand-purple: #663996;
-    --brand-violet: #702F92;
+    --brand-violet: #702f92;
 
     --background: 0 0% 100%;
     --foreground: 222 47% 11%;
@@ -48,13 +48,13 @@
   }
 
   .dark {
-    --brand-blue: #2378D6;
-    --brand-royal: #4D7DD9;
-    --brand-indigo: #6874D4;
-    --brand-purple: #8E60BF;
-    --brand-violet: #A155CD;
+    --brand-blue: #2378d6;
+    --brand-royal: #4d7dd9;
+    --brand-indigo: #6874d4;
+    --brand-purple: #8e60bf;
+    --brand-violet: #a155cd;
 
-    --background: 226 49% 8.4%;
+    --background: 226 49% 5%;
     --foreground: 210 40% 98%;
 
     --card: 226 48% 13.5%;
@@ -105,7 +105,12 @@ body {
   background-color: hsl(var(--background));
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-aeonik), sans-serif;
 }
 
@@ -123,26 +128,34 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .gradient {
-  background: conic-gradient(from 230.29deg at 51.63% 52.16%, rgb(37, 99, 235) 0deg, rgb(14, 165, 233) 67.5deg, rgb(99, 102, 241) 198.75deg, rgb(29, 78, 216) 251.25deg, rgb(59, 130, 246) 301.88deg, rgb(37, 99, 235) 360deg);
+  background: conic-gradient(
+    from 230.29deg at 51.63% 52.16%,
+    rgb(37, 99, 235) 0deg,
+    rgb(14, 165, 233) 67.5deg,
+    rgb(99, 102, 241) 198.75deg,
+    rgb(29, 78, 216) 251.25deg,
+    rgb(59, 130, 246) 301.88deg,
+    rgb(37, 99, 235) 360deg
+  );
 }
 
 /* NUMEO Signature Gradients & Utilities */
 .text-gradient {
-  background: linear-gradient(135deg, #1460AD 0%, #4650A2 50%, #702F92 100%);
+  background: linear-gradient(135deg, #1460ad 0%, #4650a2 50%, #702f92 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .dark .text-gradient {
-  background: linear-gradient(135deg, #4D7DD9 0%, #6874D4 50%, #A155CD 100%);
+  background: linear-gradient(135deg, #4d7dd9 0%, #6874d4 50%, #a155cd 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .bg-brand-gradient {
-  background: linear-gradient(135deg, #1460AD 0%, #4650A2 50%, #702F92 100%);
+  background: linear-gradient(135deg, #1460ad 0%, #4650a2 50%, #702f92 100%);
 }
 
 .border-gradient {
-  border-image: linear-gradient(135deg, #1460AD 0%, #4650A2 50%, #702F92 100%) 1;
+  border-image: linear-gradient(135deg, #1460ad 0%, #4650a2 50%, #702f92 100%) 1;
 }

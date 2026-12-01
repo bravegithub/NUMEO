@@ -19,11 +19,11 @@ export function HeroSection() {
       <MaxWidthWrapper>
         <div className="flex flex-col items-center justify-center text-center max-w-4xl mx-auto">
           {/* Badge animé */}
-          <AnimationContainer delay={0.1}>
+          {/* <AnimationContainer delay={0.1}>
             <div className="flex items-center justify-center">
               <MagicBadge title="Studio Digital & Ingénierie Logicielle" />
             </div>
-          </AnimationContainer>
+          </AnimationContainer> */}
 
           {/* Titre principal */}
           <AnimationContainer delay={0.2}>
@@ -38,21 +38,31 @@ export function HeroSection() {
           {/* Sous-titre */}
           <AnimationContainer delay={0.3}>
             <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto font-normal leading-relaxed">
-              NUMEO conçoit et développe vos applications web et mobiles sur mesure,
-              alliant performance technique, design moderne et évolutivité pérenne.
+              NUMEO conçoit et développe vos applications web et mobiles sur
+              mesure, alliant performance technique, design moderne et
+              évolutivité pérenne.
             </p>
           </AnimationContainer>
 
           {/* Boutons d'action */}
           <AnimationContainer delay={0.4}>
             <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
-              <Button asChild size="lg" className="w-full sm:w-auto gap-2 text-base px-7 bg-brand-gradient text-white hover:opacity-95 shadow-lg shadow-brand-royal/25 border-0">
+              <Button
+                asChild
+                size="lg"
+                className="w-full sm:w-auto gap-2 text-base px-7 bg-brand-gradient text-white hover:opacity-95 shadow-lg shadow-brand-royal/25 border-0"
+              >
                 <Link href="/contact">
                   Démarrer un projet
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </Button>
-              <Button asChild size="lg" variant="outline" className="w-full sm:w-auto gap-2 text-base px-7">
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="w-full sm:w-auto gap-2 text-base px-7"
+              >
                 <Link href="/portfolio">
                   <FolderKanban className="h-4 w-4 text-primary" />
                   Voir nos réalisations

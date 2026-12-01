@@ -41,17 +41,17 @@ export function Navbar() {
         "sticky top-0 inset-x-0 w-full z-50 transition-all duration-300",
         scrolled
           ? "border-b border-border/60 bg-background/85 backdrop-blur-xl shadow-sm"
-          : "bg-transparent border-b border-transparent"
+          : "bg-transparent border-b border-transparent",
       )}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
         {/* Logo NUMEO */}
         <Link
           href="/"
-          className="flex items-center gap-2.5 group focus:outline-none"
+          className="flex items-center gap-2.5 group focus:outline-none "
           aria-label={siteConfig.name}
         >
-          <NumeoLogo width={140} height={36} />
+          <NumeoLogo width={100} height={10} imageUrl="/images/Numeo-nbg.png" />
         </Link>
 
         {/* Liens Desktop */}
