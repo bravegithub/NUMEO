@@ -45,11 +45,11 @@
   }
 
   .dark {
-    --brand-blue: #2378d6;
-    --brand-royal: #4d7dd9;
-    --brand-indigo: #6874d4;
-    --brand-purple: #8e60bf;
-    --brand-violet: #a155cd;
+    --brand-blue: #00a6ff;
+    --brand-royal: #2979ff;
+    --brand-indigo: #6554ff;
+    --brand-purple: #a020f0;
+    --brand-violet: #d000ff;
 
     --background: 226 49% 5%;
     --foreground: 210 40% 98%;
@@ -129,11 +129,11 @@ h6 {
 }
 
 .dark .text-gradient {
-  background: linear-gradient(135deg, #4d7dd9 0%, #6874d4 50%, #a155cd 100%);
+  background: linear-gradient(135deg, #00a6ff 0%, #6554ff 50%, #d000ff 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .bg-brand-gradient {
-  background: linear-gradient(135deg, #1460ad 0%, #4650a2 50%, #702f92 100%);
+  background: linear-gradient(135deg, #00a6ff 0%, #6554ff 50%, #d000ff 100%);
 }

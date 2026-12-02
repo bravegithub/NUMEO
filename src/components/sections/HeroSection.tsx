@@ -2,7 +2,13 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, FolderKanban, CheckCircle2 } from "lucide-react";
+import {
+  ArrowRight,
+  FolderKanban,
+  CheckCircle2,
+  BoxesLinked,
+  MonitorCog,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import MagicBadge from "@/components/ui/magic-badge";
 import { BorderBeam } from "@/components/ui/border-beam";
@@ -109,31 +115,34 @@ export function HeroSection() {
 
                 {/* Contenu visuel simulé de l'application */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-6">
-                  <div className="rounded-lg bg-card/80 border border-border/60 p-4 space-y-2">
+                  <div className="rounded-lg bg-card/80 border border-border/60 p-4 space-y-2.5 relative">
                     <div className="h-2 w-16 bg-primary/40 rounded" />
-                    <div className="h-6 w-24 bg-primary/20 rounded font-semibold text-sm flex items-center px-2 text-primary">
-                      Streaming Vidéo
+                    <div className="h-max w-24 bg-primary/20 rounded font-medium text-sm flex items-center px-2 py-1 ">
+                      TeramaFlix
                     </div>
                     <div className="h-2 w-full bg-muted rounded" />
                     <div className="h-2 w-3/4 bg-muted rounded" />
+                    <MonitorCog className="absolute top-1 right-1  size-16 text-muted-foreground/40 opacity-40" />
                   </div>
 
-                  <div className="rounded-lg bg-card/80 border border-border/60 p-4 space-y-2">
+                  <div className="rounded-lg bg-card/80 border border-border/60 p-4 space-y-2.5 relative">
                     <div className="h-2 w-16 bg-blue-500/40 rounded" />
-                    <div className="h-6 w-28 bg-blue-500/20 rounded font-semibold text-sm flex items-center px-2 text-blue-500">
-                      Gestion de Dossiers
+                    <div className="h-max w-32 bg-primary/20 rounded font-medium text-sm flex items-center px-2 py-1 ">
+                      Gestion des cabinets d'avocats
                     </div>
                     <div className="h-2 w-full bg-muted rounded" />
                     <div className="h-2 w-4/5 bg-muted rounded" />
+                    <MonitorCog className="absolute top-1 right-1  size-16 text-muted-foreground/40 opacity-40" />
                   </div>
 
-                  <div className="rounded-lg bg-card/80 border border-border/60 p-4 space-y-2">
+                  <div className="rounded-lg bg-card/80 border border-border/60 p-4 space-y-2.5 relative">
                     <div className="h-2 w-16 bg-cyan-500/40 rounded" />
-                    <div className="h-6 w-24 bg-cyan-500/20 rounded font-semibold text-sm flex items-center px-2 text-cyan-500">
-                      Réservation Live
+                    <div className="h-max w-24 bg-primary/20 rounded font-medium text-sm flex items-center px-2 py-1 ">
+                      Réservation en ligne
                     </div>
                     <div className="h-2 w-full bg-muted rounded" />
                     <div className="h-2 w-2/3 bg-muted rounded" />
+                    <MonitorCog className="absolute top-1 right-1  size-16 text-muted-foreground/40 opacity-40" />
                   </div>
                 </div>
               </div>

@@ -9,13 +9,13 @@ export const siteConfig: SiteConfig = {
   ogImage: "/thumbnail.png", // TODO: créer une image 1200x630
   contact: {
     // TODO: remplacer par l'adresse email officielle de NUMEO
-    email: "contact@numeo.tech", // TODO: remplacer
+    email: "contact@numeotech.com", // TODO: remplacer
     // TODO: remplacer par le numéro de téléphone officiel
-    phone: "+33 1 00 00 00 00", // TODO: remplacer
+    phone: "+257 61 29 11 37", // TODO: remplacer
     // TODO: remplacer par l'adresse postale réelle
-    address: "123 Avenue du Numérique", // TODO: remplacer
-    city: "Paris", // TODO: remplacer
-    country: "France", // TODO: remplacer
+    address: "Kamenge, 2e Avenue, n°85", // TODO: remplacer
+    city: "Bujumbura", // TODO: remplacer
+    country: "Burundi", // TODO: remplacer
   },
   links: {
     // TODO: remplacer par l'URL LinkedIn de l'entreprise

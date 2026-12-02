@@ -3,7 +3,15 @@
 import React, { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle, Clock } from "lucide-react";
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Send,
+  CheckCircle,
+  AlertCircle,
+  Clock,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -12,7 +20,12 @@ import MagicBadge from "@/components/ui/magic-badge";
 import AnimationContainer from "@/components/global/animation-container";
 import MaxWidthWrapper from "@/components/global/max-width-wrapper";
 import { siteConfig } from "@/lib/constants";
-import { contactSchema, ContactSchema, PROJECT_TYPES, BUDGET_RANGES } from "@/lib/validations/contact";
+import {
+  contactSchema,
+  ContactSchema,
+  PROJECT_TYPES,
+  BUDGET_RANGES,
+} from "@/lib/validations/contact";
 import { submitContactAction } from "@/actions/contact";
 import { toast } from "sonner";
 
@@ -70,8 +83,9 @@ export default function ContactPage() {
 
           <AnimationContainer delay={0.3}>
             <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Partagez-nous vos objectifs, vos contraintes et vos délais.
-              Notre équipe technique étudie votre demande et vous répond sous 24 à 48 heures ouvrées.
+              Partagez-nous vos objectifs, vos contraintes et vos délais. Notre
+              équipe technique étudie votre demande et vous répond sous 24 à 48
+              heures ouvrées.
             </p>
           </AnimationContainer>
         </div>
@@ -90,7 +104,9 @@ export default function ContactPage() {
                     <Mail className="h-5 w-5" />
                   </div>
                   <div>
-                    <span className="text-xs text-muted-foreground block font-medium">Adresse Email</span>
+                    <span className="text-xs text-muted-foreground block font-medium">
+                      Adresse Email
+                    </span>
                     <a
                       href={`mailto:${siteConfig.contact.email}`}
                       className="font-medium text-foreground hover:text-primary transition-colors break-all"
@@ -105,7 +121,9 @@ export default function ContactPage() {
                     <Phone className="h-5 w-5" />
                   </div>
                   <div>
-                    <span className="text-xs text-muted-foreground block font-medium">Téléphone</span>
+                    <span className="text-xs text-muted-foreground block font-medium">
+                      Téléphone
+                    </span>
                     <a
                       href={`tel:${siteConfig.contact.phone}`}
                       className="font-medium text-foreground hover:text-primary transition-colors"
@@ -120,7 +138,9 @@ export default function ContactPage() {
                     <MapPin className="h-5 w-5" />
                   </div>
                   <div>
-                    <span className="text-xs text-muted-foreground block font-medium">Localisation</span>
+                    <span className="text-xs text-muted-foreground block font-medium">
+                      Localisation
+                    </span>
                     <span className="font-medium text-foreground">
                       {siteConfig.contact.address}, {siteConfig.contact.city}
                     </span>
@@ -132,7 +152,9 @@ export default function ContactPage() {
                     <Clock className="h-5 w-5" />
                   </div>
                   <div>
-                    <span className="text-xs text-muted-foreground block font-medium">Horaires d&apos;ouverture</span>
+                    <span className="text-xs text-muted-foreground block font-medium">
+                      Horaires d&apos;ouverture
+                    </span>
                     <span className="font-medium text-foreground">
                       Du lundi au vendredi &mdash; 9h00 à 18h00
                     </span>
@@ -142,7 +164,9 @@ export default function ContactPage() {
 
               <div className="pt-6 border-t border-border/50 space-y-2 text-xs text-muted-foreground">
                 <p>
-                  🔒 <strong>Confidentialité garantie :</strong> toutes les données partagées font l&apos;objet d&apos;un accord tacite de non-divulgation.
+                  <strong>Confidentialité garantie :</strong> toutes les données
+                  partagées font l&apos;objet d&apos;un accord tacite de
+                  non-divulgation.
                 </p>
               </div>
             </div>
@@ -162,15 +186,24 @@ export default function ContactPage() {
                   <p className="text-sm text-muted-foreground max-w-md">
                     {serverSuccess}
                   </p>
-                  <Button variant="outline" onClick={() => setServerSuccess(null)}>
+                  <Button
+                    variant="outline"
+                    onClick={() => setServerSuccess(null)}
+                  >
                     Envoyer une autre demande
                   </Button>
                 </div>
               ) : (
-                <form onSubmit={handleSubmit(onSubmit)} className="space-y-5" noValidate>
+                <form
+                  onSubmit={handleSubmit(onSubmit)}
+                  className="space-y-5"
+                  noValidate
+                >
                   {/* Champ Honeypot caché anti-spam */}
                   <div className="hidden" aria-hidden="true">
-                    <label htmlFor="honeypot">Ne pas remplir ce champ si vous êtes humain</label>
+                    <label htmlFor="honeypot">
+                      Ne pas remplir ce champ si vous êtes humain
+                    </label>
                     <input
                       id="honeypot"
                       type="text"
@@ -188,7 +221,11 @@ export default function ContactPage() {
                         id="name"
                         placeholder="Ex: Jean Dupont"
                         {...register("name")}
-                        className={errors.name ? "border-destructive focus-visible:ring-destructive" : ""}
+                        className={
+                          errors.name
+                            ? "border-destructive focus-visible:ring-destructive"
+                            : ""
+                        }
                       />
                       {errors.name && (
                         <p className="text-xs text-destructive flex items-center gap-1 mt-1">
@@ -205,7 +242,11 @@ export default function ContactPage() {
                         type="email"
                         placeholder="jean@entreprise.com"
                         {...register("email")}
-                        className={errors.email ? "border-destructive focus-visible:ring-destructive" : ""}
+                        className={
+                          errors.email
+                            ? "border-destructive focus-visible:ring-destructive"
+                            : ""
+                        }
                       />
                       {errors.email && (
                         <p className="text-xs text-destructive flex items-center gap-1 mt-1">
@@ -240,7 +281,9 @@ export default function ContactPage() {
                         id="projectType"
                         {...register("projectType")}
                         className={`flex h-10 w-full rounded-md border bg-background px-3 py-2 text-sm ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ${
-                          errors.projectType ? "border-destructive focus-visible:ring-destructive" : "border-input"
+                          errors.projectType
+                            ? "border-destructive focus-visible:ring-destructive"
+                            : "border-input"
                         }`}
                       >
                         <option value="">Sélectionnez un domaine...</option>
@@ -261,13 +304,17 @@ export default function ContactPage() {
 
                   {/* Budget estimé */}
                   <div className="space-y-1.5">
-                    <Label htmlFor="budget">Enveloppe budgétaire indicative (facultatif)</Label>
+                    <Label htmlFor="budget">
+                      Enveloppe budgétaire indicative (facultatif)
+                    </Label>
                     <select
                       id="budget"
                       {...register("budget")}
                       className="flex h-10 w-full rounded-md border border-input bg-background px-3 py-2 text-sm ring-offset-background placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                     >
-                      <option value="">Sélectionnez une tranche budgétaire...</option>
+                      <option value="">
+                        Sélectionnez une tranche budgétaire...
+                      </option>
                       {BUDGET_RANGES.map((range) => (
                         <option key={range} value={range}>
                           {range}
@@ -278,13 +325,19 @@ export default function ContactPage() {
 
                   {/* Message */}
                   <div className="space-y-1.5">
-                    <Label htmlFor="message">Description de votre besoin *</Label>
+                    <Label htmlFor="message">
+                      Description de votre besoin *
+                    </Label>
                     <Textarea
                       id="message"
                       rows={5}
                       placeholder="Expliquez-nous vos objectifs, les fonctionnalités désirées et vos échéances cibles..."
                       {...register("message")}
-                      className={errors.message ? "border-destructive focus-visible:ring-destructive" : ""}
+                      className={
+                        errors.message
+                          ? "border-destructive focus-visible:ring-destructive"
+                          : ""
+                      }
                     />
                     {errors.message && (
                       <p className="text-xs text-destructive flex items-center gap-1 mt-1">
@@ -294,7 +347,12 @@ export default function ContactPage() {
                     )}
                   </div>
 
-                  <Button type="submit" size="lg" disabled={isSubmitting} className="w-full gap-2">
+                  <Button
+                    type="submit"
+                    size="lg"
+                    disabled={isSubmitting}
+                    className="w-full gap-2"
+                  >
                     {isSubmitting ? (
                       "Transmission en cours..."
                     ) : (
