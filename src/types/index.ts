@@ -1,16 +1,5 @@
 import { LucideIcon } from "lucide-react";
 
-export interface NavLink {
-  title: string;
-  href: string;
-  menu?: {
-    title: string;
-    tagline: string;
-    href: string;
-    icon: LucideIcon;
-  }[];
-}
-
 export interface SiteConfig {
   name: string;
   slogan: string;
@@ -102,16 +91,6 @@ export interface TeamMember {
     twitter?: string;
     github?: string;
   };
-}
-
-export interface ContactFormData {
-  name: string;
-  email: string;
-  phone?: string;
-  projectType: string;
-  budget?: string;
-  message: string;
-  honeypot?: string;
 }
 
 export interface ContactResponse {

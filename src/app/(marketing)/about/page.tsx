@@ -1,12 +1,9 @@
 import React from "react";
-import Link from "next/link";
-import { ArrowRight, Target, Eye, Heart, Shield, Users, Award, Code2 } from "lucide-react";
-import { Button } from "@/components/ui/button";
+import { Target, Eye, Heart, Shield, Code2 } from "lucide-react";
 import MagicBadge from "@/components/ui/magic-badge";
 import MagicCard from "@/components/ui/magic-card";
 import AnimationContainer from "@/components/global/animation-container";
 import MaxWidthWrapper from "@/components/global/max-width-wrapper";
-import { siteConfig } from "@/lib/constants";
 import { teamMembers } from "@/data/team";
 import { CTASection } from "@/components/sections/CTASection";
 

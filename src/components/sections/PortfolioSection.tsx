@@ -2,7 +2,7 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, ExternalLink, Layers, Sparkles } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import MagicBadge from "@/components/ui/magic-badge";
@@ -112,5 +112,3 @@ export function PortfolioSection() {
     </section>
   );
 }
-
-export default PortfolioSection;

@@ -25,9 +25,6 @@
     --secondary: 269 45% 41%;
     --secondary-foreground: 0 0% 100%;
 
-    --tertiary: 210 40% 96.1%;
-    --tertiary-foreground: 222 47% 11%;
-
     --subtle: 210 40% 96.1%;
     --subtle-foreground: 215 16% 47%;
 
@@ -68,9 +65,6 @@
 
     --secondary: 269 45% 58%;
     --secondary-foreground: 0 0% 100%;
-
-    --tertiary: 226 40% 18%;
-    --tertiary-foreground: 210 40% 98%;
 
     --subtle: 226 40% 16%;
     --subtle-foreground: 215 20.2% 65.1%;
@@ -127,18 +121,6 @@ h6 {
   background: transparent;
 }
 
-.gradient {
-  background: conic-gradient(
-    from 230.29deg at 51.63% 52.16%,
-    rgb(37, 99, 235) 0deg,
-    rgb(14, 165, 233) 67.5deg,
-    rgb(99, 102, 241) 198.75deg,
-    rgb(29, 78, 216) 251.25deg,
-    rgb(59, 130, 246) 301.88deg,
-    rgb(37, 99, 235) 360deg
-  );
-}
-
 /* NUMEO Signature Gradients & Utilities */
 .text-gradient {
   background: linear-gradient(135deg, #1460ad 0%, #4650a2 50%, #702f92 100%);
@@ -154,8 +136,4 @@ h6 {
 
 .bg-brand-gradient {
   background: linear-gradient(135deg, #1460ad 0%, #4650a2 50%, #702f92 100%);
-}
-
-.border-gradient {
-  border-image: linear-gradient(135deg, #1460ad 0%, #4650a2 50%, #702f92 100%) 1;
 }

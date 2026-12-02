@@ -182,5 +182,3 @@ export function NumeoLogo({
     </div>
   );
 }
-
-export default NumeoLogo;

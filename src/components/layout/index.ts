@@ -1,3 +1,3 @@
-export { Navbar, NAV_ITEMS } from "./Navbar";
+export { Navbar } from "./Navbar";
 export { Footer } from "./Footer";
 export { ThemeToggle } from "./ThemeToggle";

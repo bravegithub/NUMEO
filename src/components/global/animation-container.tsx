@@ -10,7 +10,7 @@ interface AnimationContainerProps {
   className?: string;
 }
 
-export const AnimationContainer = ({
+const AnimationContainer = ({
   children,
   className,
   reverse,

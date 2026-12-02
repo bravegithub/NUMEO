@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { CheckCircle2, ShieldCheck, Zap, Users, Code, Award } from "lucide-react";
+import { ShieldCheck, Zap, Users, Code } from "lucide-react";
 import MagicBadge from "@/components/ui/magic-badge";
 import AnimationContainer from "@/components/global/animation-container";
 import MaxWidthWrapper from "@/components/global/max-width-wrapper";
@@ -84,5 +84,3 @@ export function WhyUsSection() {
     </section>
   );
 }
-
-export default WhyUsSection;

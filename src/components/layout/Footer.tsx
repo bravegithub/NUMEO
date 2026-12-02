@@ -200,7 +200,7 @@ export function Footer() {
         </div>
 
         {/* Effet visuel discret en bas */}
-        <div className="my-10 h-28 hidden md:flex items-center justify-center pointer-events-none opacity-">
+        <div className="my-10 h-28 hidden md:flex items-center justify-center pointer-events-none opacity-25">
           <TextHoverEffect text="NUMEO" />
         </div>
 

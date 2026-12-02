@@ -2,13 +2,12 @@
 
 import React from "react";
 import Link from "next/link";
-import { ArrowRight, Sparkles, FolderKanban, CheckCircle2 } from "lucide-react";
+import { ArrowRight, FolderKanban, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import MagicBadge from "@/components/ui/magic-badge";
 import { BorderBeam } from "@/components/ui/border-beam";
 import AnimationContainer from "@/components/global/animation-container";
 import MaxWidthWrapper from "@/components/global/max-width-wrapper";
-import { siteConfig } from "@/lib/constants";
 
 export function HeroSection() {
   return (
@@ -145,5 +144,3 @@ export function HeroSection() {
     </section>
   );
 }
-
-export default HeroSection;
