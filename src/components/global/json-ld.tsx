@@ -10,7 +10,7 @@ export function JsonLd() {
     name: siteConfig.name,
     legalName: siteConfig.name,
     url: baseUrl,
-    logo: `${baseUrl}/favicon.png`,
+    logo: `${baseUrl}/android-chrome-512x512.png`,
     description: siteConfig.description,
     slogan: siteConfig.slogan,
     email: siteConfig.contact.email,

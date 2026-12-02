@@ -6,7 +6,7 @@ export const siteConfig: SiteConfig = {
   description:
     "NUMEO accompagne les entreprises dans la conception et le développement d'applications web et mobiles modernes, le design UI/UX, le conseil stratégique et la maintenance de solutions numériques performantes.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000",
-  ogImage: "/thumbnail.png",
+  ogImage: "/thumbnail.png", // TODO: créer une image 1200x630
   contact: {
     // TODO: remplacer par l'adresse email officielle de NUMEO
     email: "contact@numeo.tech", // TODO: remplacer
