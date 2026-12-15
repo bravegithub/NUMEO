@@ -6,6 +6,7 @@ import AnimationContainer from "@/components/global/animation-container";
 import MaxWidthWrapper from "@/components/global/max-width-wrapper";
 import { teamMembers } from "@/data/team";
 import { CTASection } from "@/components/sections/CTASection";
+import { TeamAvatar } from "@/components/ui/team-avatar";
 
 export const metadata = {
   title: "À propos de NUMEO",
@@ -58,8 +59,9 @@ export default function AboutPage() {
 
           <AnimationContainer delay={0.3}>
             <p className="mt-4 text-base sm:text-lg text-muted-foreground leading-relaxed">
-              NUMEO est une entreprise de solutions numériques spécialisée dans la conception,
-              le développement et l&apos;accompagnement d&apos;applications web et mobiles d&apos;envergure.
+              NUMEO est une entreprise de solutions numériques spécialisée dans
+              la conception, le développement et l&apos;accompagnement
+              d&apos;applications web et mobiles d&apos;envergure.
             </p>
           </AnimationContainer>
         </div>
@@ -74,13 +76,17 @@ export default function AboutPage() {
               Donner corps aux idées digitales avec précision
             </h2>
             <p className="text-muted-foreground leading-relaxed">
-              Fondée sur la conviction que la technologie doit être un levier d&apos;efficacité simple et puissant,
-              NUMEO accompagne les entreprises et institutions dans la digitalisation de leurs activités.
+              Fondée sur la conviction que la technologie doit être un levier
+              d&apos;efficacité simple et puissant, NUMEO accompagne les
+              entreprises et institutions dans la digitalisation de leurs
+              activités.
             </p>
             <p className="text-muted-foreground leading-relaxed">
-              De la mise en place de plateformes de streaming média à la dématérialisation de processus judiciaires sensibles
-              ou la création de systèmes de réservation interactifs, nous réunissons le design UI/UX, l&apos;ingénierie logicielle
-              et l&apos;infogérance sous un même toit.
+              De la mise en place de plateformes de streaming média à la
+              dématérialisation de processus judiciaires sensibles ou la
+              création de systèmes de réservation interactifs, nous réunissons
+              le design UI/UX, l&apos;ingénierie logicielle et
+              l&apos;infogérance sous un même toit.
             </p>
             {/* Note TODO pour les détails historiques spécifiques */}
             {/* TODO: ajouter la date de création officielle, le lieu de fondation et les fondateurs si souhaité */}
@@ -94,14 +100,18 @@ export default function AboutPage() {
               Notre Mission
             </h3>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Rendre les organisations plus agiles, plus performantes et plus proches de leurs utilisateurs grâce à des outils digitaux sur mesure, sécurisés et maintenables.
+              Rendre les organisations plus agiles, plus performantes et plus
+              proches de leurs utilisateurs grâce à des outils digitaux sur
+              mesure, sécurisés et maintenables.
             </p>
             <div className="pt-4 border-t border-border/50">
               <h4 className="font-heading text-sm font-semibold text-foreground mb-1">
                 Notre Vision
               </h4>
               <p className="text-xs text-muted-foreground leading-relaxed">
-                Un monde connecté où chaque entreprise dispose d&apos;infrastructures numériques fiables, capables de soutenir durablement son développement.
+                Un monde connecté où chaque entreprise dispose
+                d&apos;infrastructures numériques fiables, capables de soutenir
+                durablement son développement.
               </p>
             </div>
           </div>
@@ -153,7 +163,8 @@ export default function AboutPage() {
               Une équipe d&apos;experts engagés
             </h2>
             <p className="mt-3 text-sm text-muted-foreground">
-              Des profils complémentaires réunis autour de la passion du code, du design et du produit.
+              Des profils complémentaires réunis autour de la passion du code,
+              du design et du produit.
             </p>
           </div>
 
@@ -161,32 +172,28 @@ export default function AboutPage() {
             {teamMembers.map((member) => (
               <MagicCard
                 key={member.id}
-                className="p-6 rounded-2xl border border-border/70 flex flex-col justify-between h-full bg-card/60"
+                className="group p-6 rounded-2xl border border-border/70 hover:border-primary/40 transition-colors flex flex-col justify-between h-full bg-card/60"
               >
-                <div>
-                  <div className="h-44 rounded-xl bg-gradient-to-br from-primary/10 to-muted/60 flex flex-col items-center justify-center text-center p-4 mb-5 border border-border/60">
-                    <div className="h-16 w-16 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center text-primary font-heading font-bold text-xl mb-2">
-                      {member.name.charAt(0)}
-                    </div>
-                    <span className="text-xs text-muted-foreground font-mono">
-                      {/* TODO: photo réelle */}
-                      Photo à venir
-                    </span>
+                <div className="flex flex-col items-center text-center">
+                  <div className="w-full py-7 px-4 rounded-xl bg-gradient-to-b from-primary/10 via-muted/40 to-transparent flex flex-col items-center justify-center mb-6 border border-border/50 relative overflow-hidden">
+                    <div className="absolute -top-10 w-36 h-36 bg-brand-royal/10 rounded-full blur-2xl pointer-events-none" />
+                    <TeamAvatar src={member.avatar} name={member.name} />
                   </div>
 
-                  <h3 className="font-heading text-lg font-semibold text-foreground">
+                  <h3 className="font-heading text-lg font-bold text-foreground tracking-tight">
                     {member.name}
                   </h3>
-                  <span className="text-xs font-medium text-primary block mt-0.5">
+                  <span className="text-xs font-semibold text-primary block mt-1 leading-snug">
                     {member.role}
                   </span>
-                  <p className="mt-3 text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                  <p className="mt-3.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">
                     {member.bio}
                   </p>
                 </div>
 
-                <div className="pt-4 mt-4 border-t border-border/40 text-xs text-muted-foreground">
-                  Fiche collaborateur NUMEO
+                <div className="pt-4 mt-6 border-t border-border/40 flex items-center justify-between text-[11px] uppercase tracking-wider font-medium text-muted-foreground/80">
+                  <span>NUMEO</span>
+                  <span>Équipe</span>
                 </div>
               </MagicCard>
             ))}
